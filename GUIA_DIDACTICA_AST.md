@@ -1,0 +1,66 @@
+# Guía didáctica: sc_what — Buscador de Grupos Multiplataforma 🔍💬
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Oxetivu
+
+Aprender a usar `group_finder.py` pasu a pasu, entender cada opción y comprobar el resultáu.
+
+## Antes d’empezar
+
+Buscador de enlaces de invitación públicos pa grupos de WhatsApp, Signal, Microsoft Teams, Discord y Telegram usando dorks de búsqueda a través de ddgs (DuckDuckGo y otros backends).
+
+## Pasu 1. Preparar l’entornu
+
+```bash
+git clone https://github.com/BENDER35/sc_wha.git
+cd sc_wha
+chmod +x group_finder.py
+```
+
+## Pasu 2. Probar de forma segura
+
+Executa primero l’ayuda o’l modo simulación (si esiste) y llee la salida:
+
+```bash
+./group_finder.py --help
+```
+
+## Pasu 3. Executar un casu real
+
+```bash
+git clone https://github.com/BENDER35/sc_what.git
+cd sc_what
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e .
+pip install -e ".[dev]"
+```
+
+## Pasu 4. Comprobar
+
+- Mira los ficheros xeneraos y la salida de terminal.
+- Usa `git status` pa confirmar que nun hai cambeos inesperaos.
+- Si da fallu, vuelve executar con `--help` y revisa los requisitos.
+
+## Exercicios
+
+1. Executa el script con cada opción principal y anota les diferencies.
+2. Cambia un parámetru y esplica cómo cambia’l resultáu.
+3. Restaura l’estáu inicial con `git checkout -- .`.
+
+## Problemes habituales
+
+| Síntoma | Aición |
+|---|---|
+| `Permission denied` | `chmod +x group_finder.py` |
+| Falta un módulu de Python | `python3 -m pip install <módulu>` |
+| L’espeyu nun sincroniza | Comprueba los secretos `GITLAB_TOKEN` / `GH_TOKEN` |
+
+## Glosariu
+
+- **script**: ficheru con instrucciones pa automatizar una xera.
+- **espeyu**: copia idéntica del repositoriu n’otra plataforma.
+- **dry-run**: simulación que nun cambia nada.
+
+Pa más contestu: Buscador de enlaces de invitación públicos para grupos de WhatsApp, Signal, Microsoft Teams, Discord y Telegram usando dorks de búsqueda a través de ddgs (DuckDuckGo y otros backends)..

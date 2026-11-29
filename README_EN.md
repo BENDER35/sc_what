@@ -1,0 +1,59 @@
+# sc_what — Buscador de Grupos Multiplataforma 🔍💬
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+Buscador de enlaces de invitación públicos para grupos de WhatsApp, Signal, Microsoft Teams, Discord y Telegram usando dorks de búsqueda a través de ddgs (DuckDuckGo y otros backends).
+
+## Main files
+
+- `group_finder.py`
+- `sc_gm/bin/Activate.ps1`
+- `tests/test_cli.py`
+- `tests/test_extract.py`
+- `tests/test_output.py`
+- `tests/test_search.py`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/BENDER35/sc_wha.git
+cd sc_wha
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+git clone https://github.com/BENDER35/sc_what.git
+cd sc_what
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e .
+pip install -e ".[dev]"
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `BENDER35/sc_wha`
+- GitLab: `BENDER_5000/sc_wha`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.
