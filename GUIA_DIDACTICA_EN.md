@@ -64,3 +64,9 @@ pip install -e ".[dev]"
 - **dry-run**: simulation that changes nothing.
 
 For more context: Buscador de enlaces de invitación públicos para grupos de WhatsApp, Signal, Microsoft Teams, Discord y Telegram usando dorks de búsqueda a través de ddgs (DuckDuckGo y otros backends)..
+
+## Appendix: Windows
+
+1. Install WSL2 with `wsl --install` and work from the Ubuntu distribution.
+2. To sync mirrors from PowerShell, set `GITLAB_TOKEN` or `GH_TOKEN` and run the corresponding `.ps1` in `scripts/`.
+3. Verify with `git status` and `git ls-remote` on both platforms.
