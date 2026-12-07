@@ -1,4 +1,9 @@
-# sc_what — Buscador de Grupos Multiplataforma 🔍💬
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_what
+- GitLab: https://gitlab.com/BENDER_5000/sc_what
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 Buscador de enlaces de invitación **públicos** para grupos de **WhatsApp, Signal, Microsoft Teams, Discord y Telegram** usando dorks de búsqueda a través de [`ddgs`](https://pypi.org/project/ddgs/) (DuckDuckGo y otros backends).
 
